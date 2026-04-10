@@ -14,7 +14,7 @@ except ImportError:
     from importlib_metadata import version
 
 __version__ = version(__package__)
-PLATFORMS_SUPPORTED = ["linux", "win32"]
+PLATFORMS_SUPPORTED = ["linux", "win32", "darwin"]
 
 if platform == "win32":
     from comtypes import client
